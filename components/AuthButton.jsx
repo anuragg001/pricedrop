@@ -3,7 +3,7 @@ import React, { useState } from 'react'
 import { Button } from './ui/button'
 import { LogIn, LogOut, ShieldQuestion } from 'lucide-react'
 import { AuthModal } from './AuthModal'
-import { signOut } from '@/app/action'
+import { signOut } from '@/app/actions'
 
 const AuthButton = ({ user }) => {
     const [showAuthModal, setShowAuthModal] = useState(false)
