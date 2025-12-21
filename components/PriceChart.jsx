@@ -2,7 +2,6 @@
 import { getPriceHistory } from '@/app/actions';
 import React, { useEffect, useState } from 'react'
 import { CartesianGrid, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
-import ProductCard from './ProductCard';
 import { Loader2 } from 'lucide-react';
 
 export default function PriceChart({ productId }) {
